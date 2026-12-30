@@ -1,0 +1,26 @@
+# Generated browser build
+/dist/
+
+# Local Python caches and virtual environments
+__pycache__/
+*.py[cod]
+/.venv/
+/venv/
+
+# Local environment and tooling settings
+/.env
+/.env.*
+!/.env.example
+!/.env.sample
+/.agents/
+/.aws/
+/.codex/
+/.idea/
+/.vscode/
+
+# Editor and operating system files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

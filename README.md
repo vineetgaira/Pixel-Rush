@@ -37,3 +37,7 @@ Allow 48 minutes for six levels and 12 minutes for the final mock. Select five s
 ## License
 
 Pixel Rush is released under the [MIT License](LICENSE). Bundled dependencies include their own licenses in `vendor/`.
+
+## I am in a hurry
+
+I have a exam in 3 hours now I have to study and I created this just now so I have not polished it yet. If anyone wants to run their agents on it they can just download the offline copy and do it locally on their computers. Feel free to do it. Make it cool.

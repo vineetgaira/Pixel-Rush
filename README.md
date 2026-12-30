@@ -33,3 +33,7 @@ After editing, run `python3 build.py` to regenerate `dist/index.html` and `dist/
 ## Practice
 
 Allow 48 minutes for six levels and 12 minutes for the final mock. Select five short questions and three long topics. Use Past papers for written practice and Review to revisit missed checks. The mock measures recall, not predicted university marks.
+
+## License
+
+Pixel Rush is released under the [MIT License](LICENSE). Bundled dependencies include their own licenses in `vendor/`.
